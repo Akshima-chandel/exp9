@@ -93,7 +93,7 @@ Authorization: Bearer <JWT_TOKEN>
 1. Clone the repository
 
 ```
-git clone https://github.com/ArnavMishra786/fullstack.git
+git clone https://github.com/Akshima-chandel/exp9.git
 ```
 
 2. Navigate to the project
@@ -165,5 +165,5 @@ Through this project, we learned:
 ![ss2]![alt text](image-1.png)
 ![ss3]![alt text](image-3.png)
 ![ss4]![alt text](image-2.png)
-GitHub Repository:
+GitHub Repository:https://github.com/Akshima-chandel/exp9
 
